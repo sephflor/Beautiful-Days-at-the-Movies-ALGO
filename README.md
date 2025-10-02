@@ -1,1 +1,1 @@
-# Beautiful-Days-at-the-Movies-ALGO
+# Beautiful-Days-at-the-Movies-ALGO.The function counts the number of days between i and j where the absolute difference between the day and its reverse is divisible by k. It reverses each day using a helper function and increments the count if the condition is satisfied.
